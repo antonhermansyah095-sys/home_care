@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BABY MOM SAHABAT KECIL - Layanan Home Care Tepercaya</title>
+    <style>
+        /* --- RESET & GLOBAL STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: #333;
+            background-color: #f8f9fa;
+            line-height: 1.6;
+        }
+
+        /* --- NAVIGATION BAR --- */
+        header {
+            background-color: #ffffff;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #008080;
+        }
+
+        .logo span {
+            color: #0056b3;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #008080;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(135deg, #e0f2f1 0%, #e8f4fd 100%);
+            padding: 80px 10%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 70vh;
+        }
+
+        .hero-content {
+            max-width: 550px;
+        }
+
+        .hero-content h1 {
+            font-size: 42px;
+            color: #111;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .btn-cta {
+            background-color: #008080;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0, 128, 128, 0.3);
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .btn-cta:hover {
+            background-color: #006666;
+            transform: translateY(-2px);
+        }
+
+        /* --- SERVICES SECTION --- */
+        .services {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .services p.subtitle {
+            color: #777;
+            margin-bottom: 50px;
+        }
+
+        .services-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            width: 300px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: #008080;
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* --- CONTACT / BOOKING SECTION --- */
+        .booking {
+            background-color: #ffffff;
+            padding: 60px 10%;
+            text-align: center;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.02);
+        }
+
+        .booking h2 {
+            margin-bottom: 20px;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            transition: background-color 0.3s;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #20ba5a;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #222;
+            color: #bbb;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        /* --- RESPONSIVE DESIGN --- */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 40px 5%;
+            }
+            .hero-content h1 {
+                font-size: 32px;
+            }
+            nav a {
+                margin: 0 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">SAHABAT<span>KECIL</span></div>
+        <nav>
+            <a href="#">Beranda</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#kontak">Hubungi Kami</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Perawatan Profesional Langsung di Rumah Anda</h1>
+            <p>Membawa kenyamanan rumah sakit ke rumah Anda dengan perawat tersertifikasi, berpengalaman, dan penuh kasih sayang.</p>
+            <a href="#kontak" class="btn-cta">Pesan Perawat Sekarang</a>
+        </div>
+        </section>
+
+    <section class="services" id="layanan">
+        <h2>Layanan Unggulan Kami</h2>
+        <p class="subtitle">Kami menyediakan berbagai opsi perawatan yang disesuaikan dengan kebutuhan keluarga Anda.</p>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="service-icon">🧓</span>
+                <h3>Perawatan Lansia</h3>
+                <p>Pendampingan harian bagi kakek/nenek tercinta, mulai dari aktivitas makan, kebersihan, hingga pemantauan obat.</p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-icon">🩹</span>
+                <h3>Pasca Operasi</h3>
+                <p>Perawatan medis khusus untuk mempercepat pemulihan luka, jahitan, dan terapi fisik setelah keluar dari RS.</p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-icon">👶</span>
+                <h3>Perawatan Bayi</h3>
+                <p>Bantuan dari bidan/perawat bayi berpengalaman untuk merawat bayi baru lahir (*newborn*) dan ibu pasca melahirkan.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="booking" id="kontak">
+        <h2>Butuh Konsultasi atau Pemesanan Cepat?</h2>
+        <p style="color: #666; margin-bottom: 30px;">Tim medis kami siap melayani dan memberikan solusi terbaik 24/7 untuk Anda.</p>
+        <a href="https://wa.me/6288218104965?text=Halo%20CareSehati,%20saya%20ingin%20tanya%20layanan%20home%20care" target="_blank" class="btn-whatsapp">
+            💬 Konsultasi via WhatsApp
+        </a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SAHABATKECIL Home Care. Hak Cipta Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
